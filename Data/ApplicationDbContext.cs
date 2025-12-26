@@ -10,5 +10,10 @@ namespace E_Greetings.Data
         }
 
         public DbSet<Users> Users { get; set; }
+        public DbSet<Category> Categories { get; set; }
+        public DbSet<CardTemplate> CardTemplates { get; set; }
+        public DbSet<Subscription> Subscriptions { get; set; }
+        public DbSet<Feedback> Feedbacks { get; set; }
+        public DbSet<SentCard> SentCards { get; set; }
     }
 }

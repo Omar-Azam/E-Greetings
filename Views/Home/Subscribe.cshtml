@@ -1,0 +1,71 @@
+@{
+    ViewData["Title"] = "Subscribe";
+}
+
+<div class="container py-5 flex-grow-1">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold mb-3">Simple, Transparent Pricing</h1>
+        <p class="text-muted lead">Choose the plan that's right for you. Send happiness instantly.</p>
+    </div>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger text-center">@TempData["Error"]</div>
+    }
+
+    <div class="row justify-content-center">
+        <div class="col-lg-5 col-md-7">
+            <div class="card border-0 shadow-lg rounded-card">
+                <div class="card-body p-5 text-center">
+                    <div class="mb-4">
+                        <span class="badge bg-soft-primary text-primary px-3 py-2 rounded-pill mb-3">MOST POPULAR</span>
+                        <h2 class="display-4 fw-bold text-dark">$9.99<small class="text-muted h5 fw-normal">/mo</small></h2>
+                    </div>
+                    <ul class="list-unstyled text-start mb-5 d-inline-block">
+                        <li class="mb-3"><i class="fas fa-check text-accent me-2"></i> Unlimited E-Cards</li>
+                        <li class="mb-3"><i class="fas fa-check text-accent me-2"></i> Premium Templates</li>
+                        <li class="mb-3"><i class="fas fa-check text-accent me-2"></i> Custom Video Uploads</li>
+                        <li class="mb-3"><i class="fas fa-check text-accent me-2"></i> Priority Support</li>
+                        <li class="mb-3"><i class="fas fa-check text-accent me-2"></i> <strong>Bulk Sending (Min 10 emails)</strong></li>
+                    </ul>
+
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <form asp-controller="Subscription" asp-action="Create" method="post" class="needs-validation text-start" novalidate>
+                            <div class="mb-4">
+                                <label for="emailList" class="form-label fw-bold">Add Recipients (Required for Bulk)</label>
+                                <textarea class="form-control" name="emailList" id="emailList" rows="3" placeholder="Enter at least 10 email addresses, separated by commas..." required></textarea>
+                                <div class="form-text">Enter minimum 10 email addresses to activate bulk sending plan.</div>
+                                <div class="invalid-feedback">
+                                    Please enter at least 10 email addresses.
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100 py-3 shadow-sm hover-lift">Subscribe Now</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <div class="alert alert-warning">
+                            Please <a asp-controller="Auth" asp-action="Login">Login</a> or <a asp-controller="Auth" asp-action="Register">Register</a> to subscribe.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.querySelector('form')?.addEventListener('submit', function (e) {
+        const textarea = document.getElementById('emailList');
+        const emails = textarea.value.split(',').filter(e => e.trim().length > 0);
+        if (emails.length < 10) {
+            e.preventDefault();
+            e.stopPropagation();
+            textarea.classList.add('is-invalid');
+            alert('Please enter at least 10 email addresses.');
+        } else {
+            textarea.classList.remove('is-invalid');
+        }
+    });
+</script>

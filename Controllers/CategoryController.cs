@@ -1,27 +1,42 @@
-﻿using E_Greetings.Models;
+﻿using E_Greetings.Data;
 using Microsoft.AspNetCore.Mvc;
-using System.Diagnostics;
+using Microsoft.EntityFrameworkCore;
 
 namespace E_Greetings.Controllers
 {
     public class CategoryController : Controller
     {
-        private readonly ILogger<CategoryController> _logger;
+        private readonly ApplicationDbContext _context;
 
-        public CategoryController(ILogger<CategoryController> logger)
+        public CategoryController(ApplicationDbContext context)
         {
-            _logger = logger;
+            _context = context;
         }
 
-        public IActionResult Categories()
+        public async Task<IActionResult> Categories()
         {
-            return View();
+            // For now, if no categories in DB, we might want to seed some or just show empty
+            var categories = await _context.Categories.Where(c => c.IsActive).ToListAsync();
+            return View(categories);
         }
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
+        public async Task<IActionResult> Details(string id)
         {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            if (string.IsNullOrEmpty(id)) return RedirectToAction("Categories");
+
+            // Case-insensitive search
+            var category = await _context.Categories
+                .Include(c => c.CardTemplates) // Hypothetical navigation property, need to add to Entity if missing
+                .FirstOrDefaultAsync(c => c.Name.ToLower() == id.ToLower());
+
+            if (category == null)
+            {
+                // Fallback for demo if DB is empty
+                ViewBag.CategoryName = id;
+                return View("DetailsFallback"); // Or just show empty view
+            }
+
+            return View(category);
         }
     }
 }

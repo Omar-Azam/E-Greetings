@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\E-Greetings.csproj": {}
+    "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\E-Greetings.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\E-Greetings.csproj": {
+    "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\E-Greetings.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\E-Greetings.csproj",
+        "projectUniqueName": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\E-Greetings.csproj",
         "projectName": "E-Greetings",
-        "projectPath": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\E-Greetings.csproj",
+        "projectPath": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\E-Greetings.csproj",
         "packagesPath": "C:\\Users\\Omar Azam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\obj\\",
+        "outputPath": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

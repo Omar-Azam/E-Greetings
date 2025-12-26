@@ -1,0 +1,177 @@
+@model IEnumerable<E_Greetings.Models.Entities.SentCard>
+@{
+    Layout = null; // Using standalone layout for Admin Dashboard to match design
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - E-Greetings</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="~/css/style.css">
+    <link rel="stylesheet" href="~/css/site.css">
+    <style>
+        .admin-container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 250px;
+            flex-shrink: 0;
+            background-color: #2C3E50;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            background-color: #F8F9FA;
+            padding: 2rem;
+        }
+
+        @@media (max-width: 768px) {
+            .admin-container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                min-height: auto;
+                padding-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="px-4 mb-4 pt-4">
+                <h4 class="text-white fw-bold"><i class="fas fa-paper-plane me-2"></i>Admin</h4>
+            </div>
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a class="nav-link active text-white bg-primary bg-opacity-25" asp-controller="Dashboard" asp-action="AdminDashboard"><i class="fas fa-th-large me-3"></i>Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white-50 hover-white" asp-controller="Admin" asp-action="ManageTemplates"><i class="fas fa-images me-3"></i>Manage Templates</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white-50 hover-white" asp-controller="Admin" asp-action="Users"><i class="fas fa-users me-3"></i>View Users</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white-50 hover-white" asp-controller="Admin" asp-action="Feedbacks"><i class="fas fa-envelope me-3"></i>View Feedback</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link text-white-50 hover-white" asp-controller="Admin" asp-action="VerifyPayments"><i class="fas fa-check-circle me-3"></i>Verify Payments</a>
+                </li>
+                <li class="nav-item mt-4">
+                    <a class="nav-link text-danger" asp-controller="Auth" asp-action="Logout"><i class="fas fa-sign-out-alt me-3"></i>Logout</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h2 class="fw-bold mb-4">Dashboard Overview</h2>
+
+            <!-- Stats Cards -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-3">
+                    <div class="stat-card d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <div class="stat-icon bg-soft-primary text-primary me-3 p-3 rounded-circle">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Total Users</h6>
+                            <h3 class="fw-bold mb-0">@ViewBag.TotalUsers</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <div class="stat-icon bg-soft-success text-success me-3 p-3 rounded-circle">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Cards Sent</h6>
+                            <h3 class="fw-bold mb-0">@ViewBag.TotalSentCards</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <div class="stat-icon bg-soft-warning text-warning me-3 p-3 rounded-circle">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Premium Users</h6>
+                            <h3 class="fw-bold mb-0">@ViewBag.PremiumUsers</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-card d-flex align-items-center bg-white p-3 rounded shadow-sm">
+                        <div class="stat-icon bg-soft-danger text-danger me-3 p-3 rounded-circle">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Est. Revenue</h6>
+                            <h3 class="fw-bold mb-0">$@ViewBag.Revenue</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Transactions Table (Sent Cards as Transactions Log) -->
+            <div class="card border-0 shadow-sm rounded-card">
+                <div class="card-header bg-white py-3 border-0">
+                    <h5 class="fw-bold mb-0">Recent Sent Cards (Transactions)</h5>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0 align-middle">
+                        <thead class="bg-light">
+                            <tr>
+                                <th class="ps-4">Transaction ID</th>
+                                <th>Sender</th>
+                                <th>Recipient</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="ps-4">#@item.SentCardId.ToString().Substring(0,8)</td>
+                                    <td>@item.User.Email</td>
+                                    <td>@item.RecipientEmail</td>
+                                    <td>@item.SentAt.ToString("MMM dd, yyyy")</td>
+                                    <td><span class="badge bg-success bg-opacity-10 text-success">Sent</span></td>
+                                </tr>
+                            }
+                             @if (!Model.Any())
+                            {
+                                 <tr>
+                                    <td colspan="5" class="text-center py-4 text-muted">No transactions found.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/main.js"></script>
+    <script src="~/js/site.js"></script>
+</body>
+</html>

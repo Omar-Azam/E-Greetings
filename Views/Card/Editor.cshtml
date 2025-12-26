@@ -1,0 +1,82 @@
+@model E_Greetings.Models.Entities.CardTemplate
+
+@{
+    ViewData["Title"] = "Customize Card";
+}
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Editor Controls -->
+        <div class="col-lg-4 order-lg-2 mb-4">
+            <div class="card shadow-sm border-0 sticky-top" style="top: 100px;">
+                <div class="card-body">
+                    <h4 class="fw-bold mb-4">Customize Your Card</h4>
+                    <form asp-action="Send" method="post" class="needs-validation" novalidate>
+                        <input type="hidden" name="TemplateId" value="@Model.TemplateId" />
+                        
+                        <div class="mb-3">
+                            <label for="recipientEmail" class="form-label">Recipient Email</label>
+                            <input type="email" class="form-control" id="recipientEmail" name="RecipientEmail" required placeholder="friend@example.com">
+                            <div class="invalid-feedback">Please provide a valid email.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject Line</label>
+                            <input type="text" class="form-control" id="subject" name="Subject" required placeholder="Happy Birthday!">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Personal Message</label>
+                            <textarea class="form-control" id="message" name="Message" rows="4" placeholder="Write your heartfelt message here..."></textarea>
+                        </div>
+
+                        <!-- Canvas/Image Controls (Mock implementation for UI) -->
+                        <div class="mb-4">
+                            <label class="form-label">Add Decoration</label>
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn btn-outline-secondary btn-sm"><i class="fas fa-smile"></i></button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm"><i class="fas fa-heart"></i></button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm"><i class="fas fa-star"></i></button>
+                                <button type="button" class="btn btn-outline-secondary btn-sm"><i class="fas fa-music"></i></button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-3 shadow-sm fw-bold">Send Card <i class="fas fa-paper-plane ms-2"></i></button>
+                         <div class="text-center mt-3">
+                             <a asp-controller="Category" asp-action="Categories" class="small text-muted">Cancel and choose another</a>
+                         </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Preview -->
+        <div class="col-lg-8 order-lg-1">
+            <div class="card border-0 shadow-lg" style="min-height: 600px; background-color: #f8f9fa;">
+                <div class="card-body d-flex align-items-center justify-content-center p-0 position-relative overflow-hidden">
+                    <img src="@Model.ImageUrl" alt="Card Template" class="img-fluid w-100" style="object-fit: contain; max-height: 600px;">
+                    
+                    <!-- Overlay Text Mockup - In a real app this would be canvas rendering -->
+                    <div id="textOverlay" class="position-absolute top-50 start-50 translate-middle text-center" style="width: 80%; pointer-events: none;">
+                        <h2 id="previewMessage" class="fw-bold text-white text-shadow display-6"></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-3 text-muted small">
+                <i class="fas fa-info-circle me-1"></i> Preview shows how your card will look.
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Simple script to update preview text
+        const messageInput = document.getElementById('message');
+        const previewMessage = document.getElementById('previewMessage');
+
+        messageInput.addEventListener('input', function() {
+            previewMessage.textContent = this.value;
+        });
+    </script>
+}

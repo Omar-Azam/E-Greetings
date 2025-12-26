@@ -1,81 +1,105 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\",
+  "WorkspaceRootPath": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\categories\\wedding.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\categories\\wedding.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\categories\\newyear.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\categories\\newyear.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\categories\\festivals.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\categories\\festivals.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\categories\\birthday.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\categories\\birthday.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\core\\validations\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:core\\validations\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\core\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:core\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\core\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\core\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:core\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\views\\dashboard\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\dashboard\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Migrations\\20251225155749_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251225155749_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\core\\validations\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:core\\validations\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\core\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:core\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\models\\dtos\\emaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\models\\dtos\\emaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:models\\dtos\\emaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\models\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\models\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:models\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\e-greetings\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|c:\\users\\omar azam\\desktop\\code\\e-greetings\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{87691D7E-16A1-B254-C972-501E0F030933}|E-Greetings.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
@@ -86,184 +110,176 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RegisterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\DTOs\\RegisterDTO.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\RegisterDTO.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\DTOs\\RegisterDTO.cs",
-              "RelativeToolTip": "Models\\DTOs\\RegisterDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:52:07.876Z",
+              "DocumentIndex": 1,
+              "Title": "wedding.html",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\wedding.html",
+              "RelativeDocumentMoniker": "wwwroot\\categories\\wedding.html",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\wedding.html",
+              "RelativeToolTip": "wwwroot\\categories\\wedding.html",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T08:45:48.016Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Auth\\Login.cshtml",
-              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Auth\\Login.cshtml",
-              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-14T20:39:49.562Z",
+              "DocumentIndex": 2,
+              "Title": "newyear.html",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\newyear.html",
+              "RelativeDocumentMoniker": "wwwroot\\categories\\newyear.html",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\newyear.html",
+              "RelativeToolTip": "wwwroot\\categories\\newyear.html",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAIUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T08:45:44.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Auth\\Register.cshtml",
-              "RelativeDocumentMoniker": "Views\\Auth\\Register.cshtml",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Auth\\Register.cshtml",
-              "RelativeToolTip": "Views\\Auth\\Register.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-14T20:33:21.843Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-14T20:24:05.264Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:11:59.077Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T20:43:22.142Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T20:42:36.96Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-13T20:33:42.274Z",
+              "Title": "festivals.html",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\festivals.html",
+              "RelativeDocumentMoniker": "wwwroot\\categories\\festivals.html",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\festivals.html",
+              "RelativeToolTip": "wwwroot\\categories\\festivals.html",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T08:45:31.721Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "birthday.html",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\birthday.html",
+              "RelativeDocumentMoniker": "wwwroot\\categories\\birthday.html",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\categories\\birthday.html",
+              "RelativeToolTip": "wwwroot\\categories\\birthday.html",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAKkAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-26T08:44:46.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T20:33:21.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-14T20:24:05.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:11:59.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:43:22.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:42:36.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T20:33:42.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIwAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAACMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-13T20:27:53.411Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Dashboard\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Dashboard\\AdminDashboard.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAALEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T18:32:40.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T19:57:11.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-14T19:57:11.114Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:04:15.546Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "UniqueEmailAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Validations\\UniqueEmailAttribute.cs",
-              "RelativeDocumentMoniker": "Core\\Validations\\UniqueEmailAttribute.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Validations\\UniqueEmailAttribute.cs",
-              "RelativeToolTip": "Core\\Validations\\UniqueEmailAttribute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:23:16.322Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "OtpService.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Services\\OtpService.cs",
-              "RelativeDocumentMoniker": "Core\\Services\\OtpService.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Services\\OtpService.cs",
-              "RelativeToolTip": "Core\\Services\\OtpService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:22:23.944Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 5,
               "Title": "EmailService.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Services\\EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "Core\\Services\\EmailService.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Core\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Services\\EmailService.cs",
               "RelativeToolTip": "Core\\Services\\EmailService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -272,72 +288,135 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "EmailSettings.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\EmailSettings.cs",
-              "RelativeDocumentMoniker": "Models\\EmailSettings.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\EmailSettings.cs",
-              "RelativeToolTip": "Models\\EmailSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:15:22.024Z",
-              "EditorCaption": ""
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T20:39:49.562Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "EmailDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\DTOs\\EmailDTO.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\EmailDTO.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\DTOs\\EmailDTO.cs",
-              "RelativeToolTip": "Models\\DTOs\\EmailDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "20251225155749_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Migrations\\20251225155749_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251225155749_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Migrations\\20251225155749_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20251225155749_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:22:00.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-25T15:57:49.767Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Users.cs",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\Entities\\Users.cs",
-              "RelativeDocumentMoniker": "Models\\Entities\\Users.cs",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\Models\\Entities\\Users.cs",
-              "RelativeToolTip": "Models\\Entities\\Users.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T20:08:14.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-14T20:04:15.546Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "site.js",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\wwwroot\\js\\site.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\wwwroot\\js\\site.js",
-              "RelativeToolTip": "wwwroot\\js\\site.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-12-13T20:36:46.041Z",
-              "EditorCaption": ""
+              "DocumentIndex": 13,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\DTOs\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\DTOs\\RegisterDTO.cs",
+              "RelativeToolTip": "Models\\DTOs\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:52:07.876Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
+              "Title": "UniqueEmailAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Validations\\UniqueEmailAttribute.cs",
+              "RelativeDocumentMoniker": "Core\\Validations\\UniqueEmailAttribute.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Validations\\UniqueEmailAttribute.cs",
+              "RelativeToolTip": "Core\\Validations\\UniqueEmailAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:23:16.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Services\\OtpService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\OtpService.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Core\\Services\\OtpService.cs",
+              "RelativeToolTip": "Core\\Services\\OtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:22:23.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Models\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "Models\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:15:22.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmailDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\DTOs\\EmailDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\EmailDTO.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\DTOs\\EmailDTO.cs",
+              "RelativeToolTip": "Models\\DTOs\\EmailDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:22:00.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Users.cs",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\Models\\Entities\\Users.cs",
+              "RelativeToolTip": "Models\\Entities\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:08:14.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-13T20:36:46.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\wwwroot\\css\\site.css",
+              "DocumentMoniker": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\wwwroot\\css\\site.css",
               "RelativeToolTip": "wwwroot\\css\\site.css",
               "ViewState": "AgIAANcAAAAAAAAAAAAAwP8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-13T20:35:29.155Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "WhenOpened": "2025-12-13T20:35:29.155Z"
             }
           ]
         }

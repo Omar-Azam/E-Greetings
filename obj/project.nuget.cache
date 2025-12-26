@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nrCl5S/FrRs=",
+  "dgSpecHash": "j8fe0pzBKIQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Omar Azam\\Desktop\\E-Greetings\\E-Greetings.csproj",
+  "projectFilePath": "C:\\Users\\Omar Azam\\Desktop\\code\\E-Greetings\\E-Greetings.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Omar Azam\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Omar Azam\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

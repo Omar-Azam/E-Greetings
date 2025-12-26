@@ -1,0 +1,92 @@
+@model IEnumerable<E_Greetings.Models.Entities.SentCard>
+@{
+    ViewData["Title"] = "My Dashboard";
+    var subscription = ViewBag.Subscription as E_Greetings.Models.Entities.Subscription;
+    var isPremium = subscription != null;
+}
+
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">User Dashboard</h2>
+        <span class="text-muted">Welcome, @User.Identity?.Name</span>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <!-- Account Status -->
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-soft-primary p-3 rounded-circle text-primary me-3">
+                            <i class="fas fa-crown fa-lg"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Subscription</h6>
+                            <h4 class="fw-bold mb-0">@(isPremium ? "Premium Plan" : "Free Plan")</h4>
+                        </div>
+                    </div>
+                    @if (!isPremium)
+                    {
+                        <a asp-controller="Home" asp-action="Subscribe" class="btn btn-sm btn-primary w-100">Upgrade to Premium</a>
+                    }
+                    else
+                    {
+                         <small class="text-success fw-bold">Active until @subscription?.EndDate.ToString("MMM dd, yyyy")</small>
+                    }
+                </div>
+            </div>
+        </div>
+        <!-- Stats -->
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-soft-success p-3 rounded-circle text-success me-3">
+                            <i class="fas fa-paper-plane fa-lg"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted mb-0">Cards Sent</h6>
+                            <h4 class="fw-bold mb-0">@Model.Count()</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Activity / Sent Cards -->
+    <h4 class="fw-bold mb-3">My Sent Cards</h4>
+    <div class="card border-0 shadow-sm rounded-card overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-hover mb-0 align-middle">
+                <thead class="bg-light">
+                    <tr>
+                        <th class="ps-4">Recipient</th>
+                        <th>Occasion</th>
+                        <th>Subject</th>
+                        <th>Date Sent</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var card in Model)
+                    {
+                        <tr>
+                            <td class="ps-4 fw-bold">@card.RecipientEmail</td>
+                            <td>@(card.Template?.Title ?? "Custom")</td>
+                             <td>@card.Subject</td>
+                            <td>@card.SentAt.ToString("MMM dd, yyyy")</td>
+                            <td><button class="btn btn-sm btn-outline-secondary">View</button></td>
+                        </tr>
+                    }
+                    @if (!Model.Any())
+                    {
+                         <tr>
+                            <td colspan="5" class="text-center py-4 text-muted">No cards sent yet. Start sending today!</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

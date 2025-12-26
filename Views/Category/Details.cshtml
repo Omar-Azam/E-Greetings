@@ -1,0 +1,73 @@
+@model E_Greetings.Models.Entities.Category
+@{
+    var categoryName = Model?.Name ?? ViewBag.CategoryName as string;
+    ViewData["Title"] = categoryName;
+}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold display-4">@categoryName Cards</h1>
+        <p class="text-muted lead">Browse our collection of beautiful @categoryName templates.</p>
+    </div>
+
+    <div class="row g-4">
+        @if (Model != null && Model.CardTemplates != null && Model.CardTemplates.Any())
+        {
+            foreach (var template in Model.CardTemplates)
+            {
+                <div class="col-md-4 col-sm-6">
+                    <div class="card shadow-sm h-100 hover-lift">
+                        <img src="@template.ImageUrl" class="card-img-top" alt="@template.Title" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">@template.Title</h5>
+                            <p class="card-text text-muted small">@template.Description</p>
+                            <a asp-controller="Card" asp-action="Editor" asp-route-id="@template.TemplateId" class="btn btn-outline-primary w-100 mt-2">
+                                Customize <i class="fas fa-paint-brush ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+             <!-- Demo Mockup Data if DB is empty -->
+             <div class="col-md-4 col-sm-6">
+                <div class="card shadow-sm h-100 hover-lift">
+                    <img src="https://placehold.co/600x400?text=@(categoryName)+1" class="card-img-top" alt="Card" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Classic @categoryName</h5>
+                        <p class="card-text text-muted small">A timeless design for this special occasion.</p>
+                        <a asp-controller="Card" asp-action="Editor" asp-route-id="1" class="btn btn-outline-primary w-100 mt-2">
+                             Customize <i class="fas fa-paint-brush ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4 col-sm-6">
+                <div class="card shadow-sm h-100 hover-lift">
+                    <img src="https://placehold.co/600x400?text=@(categoryName)+2" class="card-img-top" alt="Card" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Modern @categoryName</h5>
+                        <p class="card-text text-muted small">Sleek and contemporary style.</p>
+                        <a asp-controller="Card" asp-action="Editor" asp-route-id="2" class="btn btn-outline-primary w-100 mt-2">
+                             Customize <i class="fas fa-paint-brush ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4 col-sm-6">
+                <div class="card shadow-sm h-100 hover-lift">
+                    <img src="https://placehold.co/600x400?text=@(categoryName)+3" class="card-img-top" alt="Card" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Fun @categoryName</h5>
+                        <p class="card-text text-muted small">Bright colors and fun elements.</p>
+                        <a asp-controller="Card" asp-action="Editor" asp-route-id="3" class="btn btn-outline-primary w-100 mt-2">
+                             Customize <i class="fas fa-paint-brush ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
